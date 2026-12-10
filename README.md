@@ -1,16 +1,46 @@
-## Hi there 👋
+Hi, I'm Hadi Bhai 👋
 
-<!--
-**hadideveloper22-maker/hadideveloper22-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Web Developer | Laravel & PHP Developer
 
-Here are some ideas to get you started:
+I am an independent developer from Bangladesh who enjoys building modern web applications, automation systems, and useful software tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I focus on creating practical solutions through clean code, continuous learning, and real-world projects.
+
+🚀 What I Do
+
+- Web Application Development
+- Laravel & PHP Development
+- Frontend Development
+- Automation & API Integration
+- Database Design and Management
+- Building Standalone Web Tools
+
+🛠️ Technologies & Tools
+
+- Backend: PHP, Laravel
+- Frontend: HTML, CSS, JavaScript
+- Database: MySQL
+- Tools: Git, GitHub, SmartIDE
+- Other: REST API, Automation, Linux
+
+📌 Featured Projects
+
+- Barta Bela: A Laravel-based Bengali news portal.
+- ePaper Web: An e-paper publishing and OCR project.
+- Photo Card Generator: A standalone web-based photo card design tool.
+- Automation Platform: A custom automation platform with API, Telegram Bot, and Scheduler integration.
+
+🌱 Currently Working On
+
+- Improving Laravel application development.
+- Building professional web-based tools.
+- Developing automation systems.
+- Exploring new technologies and AI integration.
+
+🤝 Connect With Me
+
+- GitHub: https://github.com/hadideveloper22-maker
+
+---
+
+⭐ Thanks for visiting my profile!
